@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Abhi Yadav - Aspiring AI/ML Engineer, Python Developer and Software Developer.">
+<meta name="author" content="Abhi Yadav">
+<title>Abhi Yadav | AI/DS Developer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{--bg:#080b14;--card:rgba(20,28,48,.75);--primary:#6c63ff;--secondary:#00d4ff;--orange:#ff9d00;--text:#f3f5ff;--muted:#a3adc2;--border:rgba(255,255,255,.1);--gradient:linear-gradient(120deg,#00d4ff,#7467ff,#ff9d00)}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+html{scroll-padding-top:100px}
+body{font-family:Poppins,sans-serif;background:var(--bg);color:var(--text);line-height:1.8;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(circle at 10% 15%,rgba(108,99,255,.18),transparent 35%),radial-gradient(circle at 90% 30%,rgba(0,212,255,.12),transparent 35%),radial-gradient(circle at 50% 100%,rgba(255,157,0,.08),transparent 35%)}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.015) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.015) 1px,transparent 1px);background-size:45px 45px}
+a{color:inherit;text-decoration:none}ul{list-style:none}
+header{position:sticky;top:0;z-index:1000;display:flex;justify-content:space-between;align-items:center;padding:15px 9%;background:rgba(8,11,20,.9);backdrop-filter:blur(20px);border-bottom:1px solid var(--border)}
+header h1{font-size:2rem;font-weight:800}header h1 span{color:var(--orange)}
+nav{display:flex;gap:22px;flex-wrap:wrap}nav a{color:var(--muted);font-size:.85rem;font-weight:500;transition:.3s}nav a:hover{color:var(--secondary)}
+section{padding:90px 9%}section>h2{font-size:2.5rem;margin-bottom:10px}section>h2:after{content:"";display:block;width:65px;height:4px;background:var(--gradient);border-radius:20px;margin-top:10px}section>p{color:var(--muted);margin-bottom:25px}
+#hero{min-height:85vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+#hero>p:first-child{color:var(--secondary);font-size:.9rem;letter-spacing:4px;font-weight:600}
+#hero h1{font-size:clamp(2.8rem,7vw,5.5rem);line-height:1.2;margin:15px 0}
+#hero h1 strong{background:var(--gradient);color:transparent;background-clip:text;-webkit-background-clip:text}
+#hero h2{color:var(--muted);font-size:clamp(1.1rem,3vw,1.8rem);margin-bottom:20px}
+#hero p{max-width:750px;color:var(--muted);margin-bottom:18px}
+#hero .actions a,#resume a{display:inline-block;margin:6px 10px 6px 0;padding:11px 20px;border:1px solid var(--primary);border-radius:30px;color:white;background:rgba(108,99,255,.14);transition:.3s}
+#hero .actions a:hover,#resume a:hover{background:var(--primary);transform:translateY(-3px)}
+.social a,#contact a{color:var(--secondary);margin-right:16px}
+#about figure{width:220px;margin:25px 0;padding:8px;background:var(--gradient);border-radius:25px}
+#about img{display:block;width:100%;border-radius:20px}#about figcaption{text-align:center;padding:8px;font-weight:600}
+#about h3,#contact h3{color:var(--secondary);margin:25px 0 12px}
+#about p,#education article p,#projects p,#journey p,#contact address p{color:var(--muted);margin-bottom:12px}
+#about ul{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:20px}
+#about li{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px;color:var(--muted)}
+#about li strong{color:var(--orange)}
+#education article,#projects article,#journey article,#contact address{padding:24px;margin:18px 0;background:var(--card);border:1px solid var(--border);border-radius:15px}
+#education article{border-left:4px solid var(--primary)}#education h3,#journey h3{color:var(--secondary);margin-bottom:8px}
+#skills h3,#projects h4{color:var(--orange);margin:25px 0 12px}
+#skills ul,#projects ul,#contact ul{display:flex;flex-wrap:wrap;gap:12px}
+#skills li{padding:10px 18px;border:1px solid rgba(108,99,255,.35);border-radius:12px;background:rgba(108,99,255,.12)}
+#projects h3{font-size:1.35rem;color:var(--secondary);margin-bottom:10px}
+#projects li{background:rgba(255,255,255,.06);border-radius:8px;padding:6px 12px;font-size:.85rem}
+#projects article>a{display:inline-block;color:var(--secondary);font-weight:600;margin-top:8px}
+#journey article{position:relative;padding-left:30px}#journey article:before{content:"";position:absolute;left:0;top:15%;height:70%;width:4px;background:var(--gradient);border-radius:10px}
+#resume{text-align:center}#resume h2:after{margin-left:auto;margin-right:auto}#resume p{color:var(--muted);margin:18px 0}
+#contact address{font-style:normal}#contact address strong{color:var(--orange)}
+footer{padding:40px 9%;text-align:center;background:linear-gradient(135deg,#101629,#080b14);border-top:1px solid var(--border)}
+footer h3{font-size:1.8rem;color:var(--secondary)}footer p{color:var(--muted);margin:8px 0}footer a{color:var(--orange)}
+@media(max-width:900px){header{flex-direction:column;gap:12px}nav{justify-content:center;gap:10px 16px}section{padding:75px 6%}}
+@media(max-width:600px){header{padding:14px 5%}header h1{font-size:1.7rem}nav a{font-size:.75rem}section{padding:60px 6%}section>h2{font-size:2rem}#about ul{grid-template-columns:1fr}#hero{min-height:75vh}}
+@media print{header{position:static}body:before,body:after{display:none}}
+</style>
+</head>
+<body>
+<header id="home"><h1>Abhi<span>.</span></h1><nav aria-label="Main Navigation">
+<a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#resume">Resume</a><a href="#contact">Contact</a>
+</nav></header>
+<main>
+<section id="hero">
+<p>WELCOME TO MY PORTFOLIO</p><h1>Hi, I'm <strong>Abhi Yadav</strong></h1>
+<h2>Aspiring AI/DS Student &amp; Python Learner</h2>
+<p>I'm a Computer Science Engineering student specializing in Artificial Intelligence and Data Science. I enjoy programming, solving problems, exploring AI technologies and building practical projects.</p>
+<p>My ambition is to become a skilled AI/DS Engineer and Software Developer.</p>
+<p class="actions"><a href="#projects">Explore My Projects →</a><a href="#contact">Get In Touch →</a><a href="#resume">View Resume ↓</a></p>
+<h3>Connect With Me</h3><p class="social"><a href="https://github.com/abhilashyadavgolla98-alt" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i> LinkedIn</a><a href="mailto:abhilashbakkathatla@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a></p>
+</section>
+<section id="about"><h2>About Me</h2><p>A little introduction about myself.</p>
+<figure><img src="profile.jpg" alt="Abhi Yadav Profile Photo" width="220"><figcaption>Abhi Yadav</figcaption></figure>
+<h3>Web Developer &amp; AI/DS Learner</h3>
+<p>I'm Abhi Yadav, currently pursuing a Bachelor of Technology in Computer Science and Engineering with a specialization in Artificial Intelligence and Data Science.</p>
+<p>My programming journey focuses on Python, Data Structures and Algorithms, problem-solving and understanding AI and Data Science concepts.</p>
+<p>I enjoy learning new technologies, experimenting with ideas and developing practical applications that solve real-world problems.</p>
+<p>I believe in continuous learning, consistency and improving my technical abilities every day.</p>
+<h3>Personal Information</h3><ul>
+<li><strong>Name:</strong> Abhi Yadav</li><li><strong>Education:</strong> B.Tech CSE (AI&amp;DS)</li><li><strong>Current Year:</strong> 2nd Year</li><li><strong>Location:</strong> Telangana, India</li><li><strong>Expected Graduation:</strong> 2029</li><li><strong>Career Goal:</strong> AI/DS Engineer</li>
+</ul></section>
+<section id="education"><h2>My Education</h2><p>My academic journey.</p>
+<article><h3>Bachelor of Technology (B.Tech)</h3><p><strong>St. Mary's Engineering College</strong></p><p>Computer Science and Engineering - AI&amp;DS</p><p>Currently Pursuing 2nd Year</p><p>Expected Graduation: 2029</p></article>
+<article><h3>Intermediate Education</h3><p>Narayana Ghatkesar</p></article>
+<article><h3>Secondary School Education</h3><p>SSVHS Kamareddy</p></article></section>
+<section id="skills"><h2>Technical Skills</h2><p>Technologies and concepts I'm learning.</p>
+<h3>Programming Languages</h3><ul><li>C Language</li><li>Python - Learning</li></ul>
+<h3>Core Technical Skills</h3><ul><li>Object-Oriented Programming</li><li>Artificial Intelligence Fundamentals</li><li>Data Structures and Algorithms</li></ul>
+<h3>Tools and Technologies</h3><ul><li>Git and GitHub</li><li>MySQL</li></ul></section>
+<section id="projects"><h2>My Projects</h2><p>Things I'm learning and building.</p>
+<article><h3>01. CampusConnect AI</h3><p>An AI-powered college management platform designed to simplify academic activities, attendance management, student performance tracking and faculty administration.</p><h4>Technologies Used</h4><ul><li>Python</li><li>MySQL</li></ul><p><strong>Status:</strong> In Progress</p><a href="https://github.com/abhilashyadavgolla98-alt/Campus-connect-AI" target="_blank" rel="noopener noreferrer">View GitHub Repository ↗</a></article>
+<article><h3>02. Python DSA Practice</h3><p>A personal Python programming repository focused on Data Structures and Algorithms, coding exercises, logical thinking and problem-solving techniques.</p><h4>Technologies Used</h4><ul><li>Python</li><li>Data Structures</li></ul><p><strong>Status:</strong> Learning and Practicing</p><a href="https://github.com/abhilashyadavgolla98-alt/Python-DSA" target="_blank" rel="noopener noreferrer">View GitHub Repository ↗</a></article>
+<article><h3>03. AI Resume Analyzer</h3><p>A planned Python-based AI application designed to analyze resumes and provide useful feedback to improve resume quality.</p><h4>Technologies Planned</h4><ul><li>Python</li><li>Artificial Intelligence</li><li>Natural Language Processing</li></ul><p><strong>Status:</strong> Planned</p></article></section>
+<section id="journey"><h2>Currently Exploring</h2><p>My continuous learning journey.</p>
+<article><h3>Python Programming</h3><p>Strengthening programming fundamentals and improving Python coding skills.</p></article>
+<article><h3>Data Structures and Algorithms</h3><p>Practicing coding problems and developing logical thinking and problem-solving abilities.</p></article>
+<article><h3>Artificial Intelligence and Data Science</h3><p>Understanding AI/DS fundamentals and exploring real-world applications.</p></article>
+<article><h3>Software Development</h3><p>Improving software development skills.</p></article></section>
+<section id="resume"><h2>My Resume</h2><p>Want to know more about my education, technical skills and projects? You can view and download my resume below.</p>
+<p><a href="resume.pdf" target="_blank"><i class="fa-solid fa-eye"></i> View My Resume</a><a href="resume.pdf" download><i class="fa-solid fa-download"></i> Download My Resume</a></p></section>
+<section id="contact"><h2>Let's Connect</h2><p>Have an opportunity, project idea or just want to connect? I'd love to hear from you.</p>
+<h3>Contact Information</h3><address>
+<p><strong>Name:</strong> Abhi Yadav</p><p><strong>Email:</strong> <a href="mailto:abhilashbakkathatla@gmail.com">abhilashbakkathatla@gmail.com</a></p>
+<p><strong>Phone:</strong> <a href="tel:+917674850146">+91 7674850146</a></p><p><strong>Location:</strong> Telangana, India</p></address>
+<h3>Social Profiles</h3><ul><li><a href="https://github.com/abhilashyadavgolla98-alt" target="_blank" rel="noopener noreferrer">GitHub Profile</a></li><li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></li></ul>
+<h3>Send Me an Email</h3><p><a href="mailto:abhilashbakkathatla@gmail.com?subject=Portfolio%20Contact">Contact Me Through Email →</a></p></section>
+</main>
+<footer><h3>Abhi Yadav</h3><p>Aspiring AI/DS Engineer | Python Learner</p><p>Building skills. Creating projects. Learning every day.</p><p><a href="#home">Back to Top ↑</a></p><p>&copy; 2026 Abhi Yadav. All Rights Reserved.</p></footer>
+</body></html>
